@@ -28,7 +28,7 @@ requests==2.34.2
     # via vuln-checker (pyproject.toml)
 toml>=0.10.2
 tomli>=2.0.1
-urllib3==2.7.0
+urllib3==2.8.0
     # via
     #   requests
     #   vuln-checker (pyproject.toml)
